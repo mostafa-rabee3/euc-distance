@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+# Local EMNIST data and generated caches are too large for git.
+data/
+*.npz
+
+# Generated previews and scratch images.
+processed_input.png
+_tmp_*.png
+_*.png
+
+# Local environment files.
+.venv/
+venv/
+env/
+.env
